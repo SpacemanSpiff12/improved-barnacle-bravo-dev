@@ -43,6 +43,25 @@ Yu-Gi-Oh! deck building heavily relies on mathematical ratios to ensure players 
 - **GitHub Pages** - Project deployment hosting
 
 ---
+---
+
+## ECHO Deployment
+
+### Application Links
+- **GitHub Repo:** https://github.com/SpacemanSpiff12/improved-barnacle-bravo-dev
+- **GitHub Pages:** https://spacemanspiff12.github.io/improved-barnacle-bravo-dev/
+- **GCP Deployment:** https://bharwell121100.barrycumbie.com
+- **GCP External IP:** 136.119.88.59
+- **SSH Verification Issue:** [SSH Verification Issue #X](https://github.com/SpacemanSpiff12/improved-barnacle-bravo-dev/issues/X) *(replace X with your actual closed issue number)*
+
+### Deployment Summary
+This application is deployed to a Google Cloud Compute Engine VM running Debian Linux and Nginx. The application is cloned from GitHub into `~/app` and its files are copied into `/var/www/html` for Nginx to serve.
+
+### Linux Commands
+- `git clone` clones the GitHub repository onto the VM.
+- `sudo cp -a` copies application files to the Nginx document root.
+- `curl -I` tests the web server's HTTP response headers.
+
 
 ## 📁 Project Structure
 
@@ -54,3 +73,6 @@ improved-barnacle-bravo-dev/
 │   └── signin.html
 ├── css/
 │   └── styles.css
+
+
+
